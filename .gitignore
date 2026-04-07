@@ -6,3 +6,5 @@ desktop.ini
 Thumbs.db
 *.log
 settings.json
+game.txt
+folder_logger.py
