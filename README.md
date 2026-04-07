@@ -11,7 +11,7 @@ A 2-player competitive arcade game that accidentally became a full game engine. 
 Two dots (red vs green). Shoot each other. First to 10 hits wins.
 
 - **Red player**: WASD to move, G to shoot, Q/E to rotate direction while stationary
-- **Green player**: Arrow keys to move, 0 to shoot, ,/. to rotate
+- **Green player**: Arrow keys to move, 0 (numpad) to shoot, ./  to rotate direction
 - Fullscreen, scales to any resolution
 - Dots render with a glow effect — colored outer ring + bright center
 - F3 toggles debug overlay (live positions, velocities, distances, projectile count)
@@ -37,7 +37,7 @@ src/
 └── settings.py              # All balance constants centralized
 ```
 
-**10,348 lines total** across 27 Python files.
+**~10,300 lines total** across 27 Python files.
 
 ### Key features
 
