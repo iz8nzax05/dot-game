@@ -2,8 +2,6 @@
 
 A 2-player competitive arcade game that accidentally became a full game engine. Built entirely from scratch in 2 weeks — somewhere along the way the engine became more interesting than the game itself.
 
-![Dot Game](assets/screenshots/level_4.png)
-
 ---
 
 ## The game
@@ -37,14 +35,14 @@ src/
 └── settings.py              # All balance constants centralized
 ```
 
-**~10,300 lines total** across 27 Python files.
+**~9,900 lines total** across 27 Python files.
 
 ### Key features
 
 - **World-to-screen coordinate system** — play area scales seamlessly to any screen resolution with automatic centering
 - **Physics** — velocity, acceleration, friction, bounce with energy loss, max speed limits
 - **Audio cooldown system** — prevents sound spam when multiple events happen simultaneously
-- **1,479-line animated start menu** — starfield background, smooth button animations, hover states, hidden dev access
+- **1,401-line animated start menu** — starfield background, smooth button animations, hover states, hidden dev access
 
 ---
 
